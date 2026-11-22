@@ -1,0 +1,25 @@
+# Стартовый mise.toml для пилота (стек: Java + Maven/Gradle, Node.js + npm/pnpm).
+# Версии — примеры, подставить версии проекта. После правки: `mise install && mise lock`.
+
+[tools]
+java = "temurin-21"     # вендор явно: JAVA_HOME выставляется при активации
+node = "22"
+pnpm = "10"             # или брать из package.json "packageManager"
+# maven = "3.9"         # только если в репозитории нет mvnw
+# gradle = "8"          # только если нет gradlew; проверить `mise registry gradle`
+# docker не управляется mise — остаётся системным
+
+[env]
+_.file = ".env"         # .env не коммитим; секреты не кладём в mise.toml
+
+[settings]
+idiomatic_version_file_enable_tools = ["pnpm"]   # версия pnpm из package.json
+
+[tasks.build]
+run = "./gradlew build"        # или: ./mvnw -q verify / pnpm build
+
+[tasks.test]
+run = "./gradlew test"         # или: ./mvnw -q test / pnpm test
+
+[tasks.lint]
+run = "pnpm lint"
