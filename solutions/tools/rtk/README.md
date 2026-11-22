@@ -2,13 +2,13 @@
 title: RTK (Rust Token Killer)
 slug: rtk
 category: tools
-status: candidate
+status: adopted
 tags: [claude-code, token-optimization, context-management, hooks, cli, rust]
 homepage: https://www.rtk-ai.app
 license: Apache-2.0 (CLI) + BUSL-1.1 (rtk-engine); rtk-oss — только Apache-2.0
 version_tested: 1.2.1
 added: 2026-11-22
-review_by: 2027-02-20
+review_by: 2027-02-23
 summary: CLI-прокси на Rust, который через хук переписывает shell-команды агента и сжимает их вывод до попадания в контекст.
 ---
 
@@ -66,6 +66,8 @@ Business / Enterprise) — в т.ч. Shield (маскирование секре
 
 ## Как используем
 
+Принят (ADR-rtk-0002, 2026-11-23) — первый замер: −14.4% вывода команд, см. [results.md](results.md).
+
 Установлен глобально в Claude Code (v1.2.1, режим хука `rtk hook claude`),
 плюс инструкция для агента в глобальном `CLAUDE.md`: считать сжатый вывод
 полным и использовать `rtk bypass`, только если вывод явно непригоден.
@@ -90,7 +92,8 @@ Business / Enterprise) — в т.ч. Shield (маскирование секре
 
 | ADR | Решение | Статус |
 |-----|---------|--------|
-| [0001](adr/0001-rtk.md) | Пробовать RTK (Rust Token Killer) | proposed |
+| [0001](adr/0001-rtk.md) | Пробовать RTK (Rust Token Killer) | superseded |
+| [0002](adr/0002-adopt-rtk.md) | Принять RTK | accepted |
 
 ## Результаты
 
