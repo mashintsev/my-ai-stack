@@ -1,0 +1,4 @@
+# Copy to .anonymize-denylist (gitignored) and list one term per line:
+# project names, product code names, clients, companies, internal services, people.
+# Matching is case-insensitive substring. For CI, put the same content into
+# the repository secret ANONYMIZE_DENYLIST.
