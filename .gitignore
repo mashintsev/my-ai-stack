@@ -1,0 +1,11 @@
+# Private anonymization denylist — never commit
+.anonymize-denylist
+
+# Raw, non-anonymized data and scratch notes
+.local/
+**/raw/
+*.raw.*
+
+.DS_Store
+__pycache__/
+.claude/settings.local.json
