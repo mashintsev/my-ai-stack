@@ -2,7 +2,7 @@
 
 <!-- Сгенерировано scripts/catalog.py — не редактировать вручную. -->
 
-Всего: **134** · candidate: 134
+Всего: **135** · candidate: 135
 
 ## tools
 
@@ -158,6 +158,7 @@
 | [LangSmith Evaluation](solutions/asdlc/langsmith-evaluation/) | `candidate` | Наборы данных, оценщики и эксперименты для сравнения версий агента и анализа рабочих запусков. | evals, datasets, regression, prompts | 1 | 0 | 2027-02-24 |
 | [OpenSpec](solutions/asdlc/openspec/) | `candidate` | Лёгкий iterative spec framework для proposal, specs, design, tasks, implementation и архивирования изменений. | spec-driven-development, brownfield, change-management, agent-skills, open-source | 1 | 0 | 2027-02-23 |
 | [OpenWiki](solutions/asdlc/openwiki/) | `candidate` | CLI LangChain для генерации и обновления Markdown-вики, которую используют coding-агенты. | codebase, documentation, deepagents, knowledge-base | 1 | 0 | 2027-02-24 |
+| [PM Skills Marketplace](solutions/asdlc/pm-skills/) | `candidate` | Набор навыков и цепочек команд для продуктовых исследований, стратегии, спецификаций и запуска. | product-management, agent-skills, discovery, prd, planning | 1 | 0 | 2027-03-03 |
 | [promptfoo](solutions/asdlc/promptfoo/) | `candidate` | MIT CLI и library для evals и red teaming prompts, RAG и agents с assertions и CI/CD-интеграцией. | llm-evals, agent-evals, red-teaming, ci-cd, rag, open-source | 1 | 0 | 2027-02-23 |
 | [Spec Kit](solutions/asdlc/spec-kit/) | `candidate` | Открытый toolkit для spec-driven development, bug fixing и idea assessment с процессами, gates и agent integrations. | spec-driven-development, planning, coding-agent, workflows, quality-gates | 1 | 0 | 2027-02-23 |
 
