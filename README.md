@@ -15,6 +15,8 @@ AI-assisted SDLC (ASDLC), агенты, оркестрация, практики
 
 Сводная таблица: **[CATALOG.md](CATALOG.md)** (генерируется автоматически).
 
+[Стек LangChain и альтернативы](docs/langchain-stack.md).
+
 ## Структура
 
 ```
@@ -33,12 +35,15 @@ solutions/                 # каталог решений
       results.md           # анонимизированные результаты применения
 docs/
   adr/                     # ADR про сам репозиторий
+  sources/                 # разборы статей и документов для пополнения стека
   process.md               # жизненный цикл решения и статусы
   anonymization.md         # правила публикации результатов
   metrics.md               # словарь стандартных метрик
 templates/solution/        # шаблоны карточки, ADR, результатов
 scripts/                   # new-solution, catalog, check-anonymization
-.claude/skills/            # скиллы для Claude Code для работы с репозиторием
+website/                   # сайт каталога на Docusaurus
+.agents/skills/            # исходники общих скиллов Codex и Claude Code
+.claude/skills/            # ссылки на эти скиллы для Claude Code
 ```
 
 ## Быстрый старт
@@ -51,7 +56,25 @@ make check                                   # проверка анонимиз
 ```
 
 В Claude Code те же действия доступны через скиллы:
-`/add-solution`, `/write-adr`, `/record-results`, `/catalog-sync`.
+`/add-solution`, `/add-source`, `/write-adr`, `/record-results`, `/catalog-sync`.
+
+## Сайт каталога
+
+Для локального запуска нужны Node.js 20 или новее, pnpm 10 и Python 3.
+
+```bash
+pnpm --dir website install --frozen-lockfile
+pnpm --dir website start
+```
+
+Сайт будет доступен по адресу [http://localhost:3000](http://localhost:3000).
+Карточки, ADR и результаты берутся из `solutions/`. Новые записи и изменения
+попадают на сайт при пересборке. Сайт проверяет анонимизацию всех выводимых
+Markdown-файлов, включая ещё не добавленные в Git.
+
+Команда `pnpm --dir website build` собирает статические файлы в
+`website/build/`. Для размещения на хостинге укажи `SITE_URL` (адрес сайта)
+и `SITE_BASE_URL` (путь с начальным и конечным слешем, по умолчанию `/`).
 
 ## Статусы
 

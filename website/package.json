@@ -1,0 +1,19 @@
+{
+  "name": "ai-stack-catalog",
+  "private": true,
+  "scripts": {
+    "start": "docusaurus start --no-open",
+    "build": "docusaurus build",
+    "serve": "docusaurus serve --no-open"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1",
+    "rehype-slug": "6.0.0"
+  }
+}
