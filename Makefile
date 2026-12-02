@@ -17,3 +17,10 @@ catalog:
 check:
 	scripts/check-anonymization.sh
 	python3 scripts/catalog.py --check
+
+.PHONY: site site-build
+site:
+	cd website && pnpm start
+
+site-build:
+	cd website && pnpm run build

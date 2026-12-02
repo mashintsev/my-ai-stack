@@ -9,3 +9,11 @@
 .DS_Store
 __pycache__/
 .claude/settings.local.json
+
+# Docusaurus dependencies, generated documents and build output
+website/node_modules/
+website/.docusaurus/
+website/build/
+website/docs/
+
+.pnpm-store/
