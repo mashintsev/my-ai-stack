@@ -2,14 +2,21 @@
 
 <!-- Сгенерировано scripts/catalog.py — не редактировать вручную. -->
 
-Всего: **135** · candidate: 135
+Всего: **145** · adopted: 1 · evaluating: 5 · candidate: 139
 
 ## tools
 
 | Решение | Статус | Описание | Теги | ADR | Применений | Пересмотр |
 |---------|--------|----------|------|-----|------------|-----------|
+| [RTK (Rust Token Killer)](solutions/tools/rtk/) | `adopted` | CLI-прокси на Rust, который через хук переписывает shell-команды агента и сжимает их вывод до попадания в контекст. | claude-code, token-optimization, context-management, hooks, cli, rust | 2 | 1 | 2027-02-23 |
+| [Claude Code](solutions/tools/claude-code/) | `evaluating` | Агентный ассистент Anthropic для разработки — терминал, IDE, desktop, веб, Slack и CI — с CLAUDE.md, хуками, скиллами, сабагентами, плагинами и MCP. | coding-agent, cli, ide, mcp, hooks, skills, subagents, anthropic | 1 | 0 | 2026-12-23 |
+| [Kimi (Moonshot AI)](solutions/tools/kimi/) | `evaluating` | Модели Kimi (K3, K3.1 Pro, открытые веса K3/K2.x) и агент Kimi Code CLI от Moonshot AI; есть Anthropic-совместимый endpoint для Claude Code. | llm, multimodal, long-context, openai-compatible, model-provider, open-weight, coding-agent, anthropic-compatible-api, claude-code, moonshot | 1 | 0 | 2026-12-23 |
+| [mise](solutions/tools/mise/) | `evaluating` | Менеджер версий dev-инструментов, переменных окружения и задач из одного mise.toml — с MCP-сервером и хуком для Claude Code. | dev-environment, java, node, toolchain, task-runner, mcp, claude-code, hooks, cli, rust | 1 | 0 | 2026-12-21 |
+| [OpenAI Codex](solutions/tools/codex/) | `evaluating` | Агент для разработки от OpenAI — open source CLI, IDE-расширение, desktop и облачные задачи — включён в планы ChatGPT, умеет ревью PR. | coding-agent, cli, ide, cloud-agent, code-review, mcp, openai, rust | 1 | 0 | 2026-12-23 |
+| [Z.ai (GLM)](solutions/tools/zai/) | `evaluating` | Модели GLM (GLM-5.x, открытые веса) от Z.ai и подписка GLM Coding Plan для Claude Code, Codex, Cline и других агентов через Anthropic-совместимый endpoint. | model-provider, open-weight, anthropic-compatible-api, claude-code, coding-plan, zhipu | 1 | 0 | 2026-12-23 |
 | [1Password](solutions/tools/1password/) | `candidate` | Коммерческий менеджер секретов с CLI, Service Accounts и self-hosted Connect API для apps и агентов. | secrets, credentials, service-accounts, cli, kubernetes, proprietary | 1 | 0 | 2027-02-24 |
 | [Amazon S3](solutions/tools/amazon-s3/) | `candidate` | Объектное хранилище с Object Lock для неизменяемого архива журналов агентных сессий. | object-storage, audit, worm, object-lock, idp, aipdlc | 1 | 0 | 2027-02-23 |
+| [AMD Strix Halo (Ryzen AI Max)](solutions/tools/strix-halo/) | `candidate` | x86-платформа AMD Ryzen AI Max (до 16 ядер Zen 5, iGPU 40 CU, до 128 ГБ общей памяти, до 96 ГБ под графику) для локального инференса крупных LLM. | hardware, local-inference, unified-memory, amd, rocm, self-hosted | 1 | 0 | 2027-02-21 |
 | [Apache APISIX](solutions/tools/apisix/) | `candidate` | Открытый API и AI gateway на NGINX/etcd с динамической маршрутизацией, hot-loaded plugins и Kubernetes ingress. | api-gateway, ai-gateway, reverse-proxy, dynamic-routing, kubernetes, open-source | 1 | 0 | 2027-02-24 |
 | [Arize Phoenix](solutions/tools/phoenix/) | `candidate` | Наблюдаемость и оценка LLM-приложений с OpenTelemetry, датасетами и экспериментами. | observability, evals, opentelemetry, playground | 1 | 0 | 2027-02-24 |
 | [Atlassian Rovo](solutions/tools/rovo/) | `candidate` | Объединяет поиск по подключённым источникам, чат и агентов для работы с корпоративными знаниями. | enterprise-search, agents | 1 | 0 | 2027-03-02 |
@@ -40,7 +47,6 @@
 | [Jaeger](solutions/tools/jaeger/) | `candidate` | Распределённая трассировка цепочек вызовов модели, инструментов, политик и проверок. | distributed-tracing, observability, opentelemetry, debugging, aipdlc | 1 | 0 | 2027-02-23 |
 | [Java and Kotlin by IntelliJ IDEA](solutions/tools/intellij-java-kotlin-lsp/) | `candidate` | Официальный IntelliJ LSP для Java и смешанных Kotlin-проектов с рефакторингами, build systems и DAP. | java, kotlin, lsp, intellij-idea, maven, gradle, bazel | 1 | 0 | 2027-02-24 |
 | [Keycloak](solutions/tools/keycloak/) | `candidate` | Self-hosted identity и access management с SSO, OIDC/OAuth2, federation и fine-grained authorization. | identity, sso, oidc, oauth2, authorization, self-hosted | 1 | 0 | 2027-02-23 |
-| [Kimi](solutions/tools/kimi/) | `candidate` | Семейство Kimi с hosted K3.1 Pro, 1M контекстом, multimodal input и OpenAI/Anthropic-совместимыми API. | llm, multimodal, long-context, coding-agent, openai-compatible | 1 | 0 | 2027-02-23 |
 | [Kong AI Gateway](solutions/tools/kong-ai-gateway/) | `candidate` | Шлюз моделей и агентных протоколов на платформе Kong с политиками и наблюдаемостью. | llm-gateway, mcp, policy, routing | 1 | 0 | 2027-02-24 |
 | [Kotlin Language Server](solutions/tools/kotlin-lsp/) | `candidate` | Официальный JetBrains LSP для Kotlin на IntelliJ-технологиях с completion, diagnostics и refactorings. | kotlin, lsp, jetbrains, intellij-idea, gradle, maven | 1 | 0 | 2027-02-24 |
 | [Kubernetes](solutions/tools/kubernetes/) | `candidate` | Платформа оркестрации контейнеров для изолированных агентных сессий, квот и автоматического восстановления. | kubernetes, containers, orchestration, agent-sandbox, idp, aipdlc | 1 | 0 | 2027-02-23 |
@@ -53,11 +59,13 @@
 | [LangSmith Sandboxes](solutions/tools/langsmith-sandboxes/) | `candidate` | Управляемые изолированные среды для команд, файлов и исполнения кода агентами. | sandbox, code-execution, filesystem, langsmith | 1 | 0 | 2027-02-24 |
 | [LangSmith Studio](solutions/tools/langsmith-studio/) | `candidate` | Среда интерактивного запуска и отладки агентов через протокол Agent Server. | agent-debugging, graph, playground, langsmith | 1 | 0 | 2027-02-24 |
 | [LangSmith Tool Gateway](solutions/tools/langsmith-tool-gateway/) | `candidate` | Управляемая точка доступа к инструментам MCP с учётными данными, политиками и аудитом. | mcp, tool-gateway, credentials, audit | 1 | 0 | 2027-02-24 |
+| [Mac mini](solutions/tools/mac-mini/) | `candidate` | Компактный Mac на Apple Silicon (M6 до 32 ГБ, M5 Pro до 64 ГБ общей памяти, 307 ГБ/с) для локального инференса небольших и средних LLM и кластеризации по Thunderbolt 5. | hardware, local-inference, unified-memory, apple-silicon, clustering, self-hosted | 1 | 0 | 2027-02-21 |
 | [Microsoft Foundry Control Plane](solutions/tools/foundry-control-plane/) | `candidate` | Контур Microsoft Foundry для инвентаризации, наблюдаемости и управления агентами. | agent-registry, inventory, governance, microsoft-foundry | 1 | 0 | 2027-02-24 |
 | [Microsoft Teams](solutions/tools/microsoft-teams/) | `candidate` | Корпоративная chat-поверхность для агентных уведомлений, действий и подтверждений в контуре Microsoft 365. | chat-ops, agent-interface, collaboration, ag-ui, aipdlc | 1 | 0 | 2027-02-23 |
 | [MiniMax M3](solutions/tools/minimax/) | `candidate` | Мультимодальная open-weight LLM с 1M контекстом и self-hosted inference, но community-лицензией. | llm, open-weights, multimodal, long-context, coding-agent, aipdlc | 1 | 0 | 2027-02-23 |
 | [Neo4j](solutions/tools/neo4j/) | `candidate` | Графовая СУБД для связей между спецификациями, артефактами, политиками и результатами PDLC. | graph-database, knowledge-graph, context-engineering, idp, aipdlc | 1 | 0 | 2027-02-23 |
 | [nginx](solutions/tools/nginx/) | `candidate` | Зрелый reverse proxy и web server для TLS termination, маршрутизации, кэша и балансировки платформенных сервисов. | reverse-proxy, tls, load-balancing, api-gateway, self-hosted | 1 | 0 | 2027-02-23 |
+| [NVIDIA DGX Spark](solutions/tools/dgx-spark/) | `candidate` | Настольный AI-суперкомпьютер NVIDIA на GB10 Grace Blackwell (128 ГБ общей памяти, 273 ГБ/с, CUDA-стек, кластер до 4 узлов по ConnectX-7). | hardware, local-inference, unified-memory, nvidia, cuda, clustering, self-hosted | 1 | 0 | 2027-02-21 |
 | [OrbStack](solutions/tools/orbstack/) | `candidate` | Лёгкая замена Docker Desktop на macOS — Docker-движок, Linux-машины и Kubernetes в одной VM; изолированные машины для запуска AI-агентов. | containers, docker, linux-vm, macos, sandbox, agent-sandbox, kubernetes, devcontainers | 1 | 0 | 2027-02-23 |
 | [Plaud](solutions/tools/plaud/) | `candidate` | Диктофоны и приложение для расшифровки разговоров, подготовки заметок и экспорта аудио и текста. | audio, transcription, meeting-notes, hardware | 1 | 0 | 2027-03-02 |
 | [Podman](solutions/tools/podman/) | `candidate` | Open-source daemonless/rootless движок OCI-контейнеров и подов с Docker-совместимым CLI/API; на macOS — через podman machine, есть GPU (Vulkan) и Podman AI Lab. | containers, docker, rootless, daemonless, linux-vm, macos, sandbox, agent-sandbox, kubernetes, local-llm, open-source | 1 | 0 | 2027-02-23 |
@@ -67,6 +75,7 @@
 | [Qdrant](solutions/tools/qdrant/) | `candidate` | Векторная СУБД для семантического и гибридного поиска по спецификациям и паттернам. | vector-database, semantic-search, rag, context-engineering, aipdlc | 1 | 0 | 2027-02-23 |
 | [Qwen 4](solutions/tools/qwen/) | `candidate` | Мультимодальная Qwen4-Max с 1M контекстом через API; self-hosted веса не подтверждены. | llm, multimodal, long-context, coding-agent, api, aipdlc | 1 | 0 | 2027-02-23 |
 | [Redis](solutions/tools/redis/) | `candidate` | In-memory хранилище структур данных для горячего контекста и состояния активных агентных сессий. | cache, in-memory, session-context, vector-search, idp, aipdlc | 1 | 0 | 2027-02-23 |
+| [Serena](solutions/tools/serena/) | `candidate` | MCP-сервер, дающий агенту IDE-подобный поиск и правку кода на уровне символов через language servers (LSP) или платный JetBrains-плагин. | mcp-server, lsp, code-navigation, refactoring, claude-code, context-retrieval, python | 1 | 0 | 2027-02-21 |
 | [Skillland](solutions/tools/skillland/) | `candidate` | Каталог навыков агентов с оценками по открытым правилам и инструментами проверки SKILL.md. | agent-skills, discovery, validation, security, developer-tools | 1 | 0 | 2027-03-02 |
 | [Slack](solutions/tools/slack/) | `candidate` | ChatOps-поверхность для долгих агентных задач, уведомлений и запросов подтверждения. | chat-ops, agent-interface, collaboration, ag-ui, aipdlc | 1 | 0 | 2027-02-23 |
 | [T-Pro 2.0](solutions/tools/t-pro/) | `candidate` | Открытая русскоязычная 33B LLM с прямым и reasoning-режимами для self-hosted сценариев. | llm, open-weights, russian-language, reasoning, self-hosted, aipdlc | 1 | 0 | 2027-02-23 |
@@ -78,6 +87,7 @@
 | [vtsls](solutions/tools/vtsls/) | `candidate` | LSP wrapper официального VS Code TypeScript extension для JavaScript, TypeScript, React JSX и TSX. | typescript, javascript, react, jsx, tsx, lsp, open-source | 1 | 0 | 2027-02-24 |
 | [Weaviate](solutions/tools/weaviate/) | `candidate` | Векторная СУБД для хранения объектов и embeddings, семантического поиска и RAG. | vector-database, semantic-search, rag, context-engineering, aipdlc | 1 | 0 | 2027-02-23 |
 | [YandexGPT 5.1 Pro](solutions/tools/yandexgpt/) | `candidate` | Hosted LLM с явным model URI, 32K контекстом и OpenAI-совместимым API. | llm, russian-language, api, openai-compatible, aipdlc | 1 | 0 | 2027-02-23 |
+| [Zoekt](solutions/tools/zoekt/) | `candidate` | Быстрый триграммный поиск по исходному коду (regex, фильтры по репо/файлам/символам) для больших и многорепозиторных кодовых баз. | code-search, context-retrieval, trigram-index, self-hosted, go | 1 | 0 | 2027-02-21 |
 
 ## frameworks
 

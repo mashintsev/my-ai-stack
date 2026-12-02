@@ -1,4 +1,4 @@
-# Результаты: Kimi
+# Результаты: Kimi (Moonshot AI)
 
 > Только анонимизированные данные — см. [docs/anonymization.md](../../../docs/anonymization.md).
 
