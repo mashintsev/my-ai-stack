@@ -36,6 +36,7 @@ solutions/                 # каталог решений
 docs/
   adr/                     # ADR про сам репозиторий
   sources/                 # разборы статей и документов для пополнения стека
+  products/                # продуктовые, рыночные и технические разборы
   process.md               # жизненный цикл решения и статусы
   anonymization.md         # правила публикации результатов
   metrics.md               # словарь стандартных метрик
@@ -56,7 +57,10 @@ make check                                   # проверка анонимиз
 ```
 
 В Claude Code те же действия доступны через скиллы:
-`/add-solution`, `/add-source`, `/write-adr`, `/record-results`, `/catalog-sync`.
+`/add-solution`, `/add-source`, `/add-product`, `/write-adr`, `/record-results`, `/catalog-sync`.
+
+Для разбора продукта укажи название или ссылку в `$add-product` (Codex) или
+`/add-product` (Claude Code). Разбор охватывает функции, рынок и реализацию.
 
 ## Сайт каталога
 

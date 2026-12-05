@@ -27,6 +27,6 @@
 
 ## Скиллы
 
-Claude Code и Codex используют общие скиллы `add-solution`, `add-source`, `write-adr`,
-`record-results` и `catalog-sync`. Исходники находятся в `.agents/skills/`.
+Claude Code и Codex используют общие скиллы `add-solution`, `add-source`, `add-product`,
+`write-adr`, `record-results` и `catalog-sync`. Исходники находятся в `.agents/skills/`.
 Claude Code находит их через относительные ссылки в `.claude/skills/`.
