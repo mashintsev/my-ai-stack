@@ -96,3 +96,7 @@ $20 за место в месяц при годовой оплате (2–150 м
 - Использование данных: https://code.claude.com/docs/en/data-usage
 - Репозиторий (issues, changelog): https://github.com/anthropics/claude-code
 - Changelog: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+
+- [Claude Code Ultimate Guide: разбор источника](../../../docs/sources/claude-code-ultimate-guide.md) — сторонний справочник, сопутствующие инструменты и рекомендации по актуальности инструкций; не официальная спецификация Claude Code.
+
+- [Разбор Context Engineering Anthropic](../../../docs/sources/anthropic-context-engineering.md) — описание гибридной загрузки материалов и сокращения истории на дату публикации (29.09.2025), не спецификация текущего релиза.

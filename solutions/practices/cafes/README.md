@@ -49,3 +49,5 @@ CAFE(S) помогает проверять уже собранный конте
 - [Аннотация авторов и библиография](https://research.google/pubs/cafes-your-agent-is-only-as-good-as-its-context/).
 - [Публикация DX](https://getdx.com/research/cafe-s-your-agent-is-only-as-good-as-its-context/).
 - [Разбор программы Atlassian](../../../docs/sources/atlassian-state-of-ai-sdlc.md).
+
+- Смежная практика — [Context Engineering](../context-engineering/README.md): управление составом входных данных; CAFE(S) остаётся способом оценки их качества.

@@ -24,6 +24,23 @@ Canvas позволяет запускать агентов в интеракт�
 инфраструктуру или корпоративное администрирование соответственно.
 [Обзор продуктов](https://docs.openhands.dev/overview/introduction).
 
+### Компоненты и актуальность
+
+На 2026-12-07 официальные страницы релизов указывают [Agent Canvas v1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0) и [Software Agent SDK v1.66.0](https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.66.0). Это опубликованные версии, не результаты наших испытаний.
+
+| Компонент | Роль |
+|---|---|
+| Agent Canvas | Пользовательская среда работы с агентами и сессиями. |
+| Software Agent SDK / Agent Server | Python-библиотека и серверный API (REST и WebSocket). |
+| Automation Server | Отдельный компонент управления автоматизациями. |
+| Extensions | Дополнительные навыки, плагины и шаблоны. |
+| Cloud / Enterprise | Управляемые или корпоративные варианты инфраструктуры. |
+
+Enterprise, согласно обзору продуктов, добавляет организации, роли, SSO, сервисные учётные записи, бюджеты и интеграции, включая Jira Data Center, GitHub и Azure DevOps. Это отдельное предложение, не следует приписывать его функции или лицензию открытому Canvas. Условия и фактическая совместимость в собственном контуре требуют проверки.
+
+Старый OpenHands CLI больше активно не поддерживается, а legacy GUI помечен устаревшим. Для нового локального развёртывания документация рекомендует Agent Canvas.
+
+
 Canvas и SDK распространяются по MIT. В Canvas можно подключить локальный
 модельный сервер, например Ollama или vLLM, и запускать каждую сессию в
 отдельном Docker-контейнере. Для этого режима проект и данные сессии
@@ -98,6 +115,6 @@ Canvas и SDK распространяются по MIT. В Canvas можно п
 
 ## Ссылки
 
-- [AI-Disrupt PDLC whitepaper, раздел 8.7, с. 145–146](https://aipdlc.ru/documents/ru/whitepaper_full_ru.pdf).
+- [AI-Disrupt PDLC whitepaper, раздел 8.7, с. 145–146](https://aipdlc.ru/documents/ru/whitepaper_full_ru.pdf) и [разбор источника](../../../docs/sources/aipdlc-whitepaper.md).
 - [Лицензия OpenHands](https://github.com/OpenHands/OpenHands/blob/main/LICENSE).
 - [Лицензия Software Agent SDK](https://github.com/OpenHands/software-agent-sdk/blob/main/LICENSE).

@@ -81,3 +81,5 @@ eval set для сравнения с Kimi и GLM. Зафиксировать mo
 
 - [Claude Platform](https://platform.claude.com/docs/en/home).
 - [Модели Claude](https://platform.claude.com/docs/en/about-claude/models/overview).
+
+- [Context Engineering Anthropic](../../../docs/sources/anthropic-context-engineering.md) — на 29.09.2025 авторами описаны очистка результатов инструментов и публичная бета memory tool; актуальные условия API необходимо сверять отдельно.

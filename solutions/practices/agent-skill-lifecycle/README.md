@@ -43,3 +43,5 @@ summary: Практика публикации, оценки и улучшени
 - [Статья Uber](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/).
 - [Спецификация Agent Skills](https://agentskills.io/specification).
 - [Разбор источника](../../../docs/sources/uber-optimizing-agent-skills.md).
+
+- [cc-skill-usage](../../tools/cc-skill-usage/README.md) — кандидат для ретроспективного учёта наблюдаемых вызовов навыков; частота не подтверждает полезность.
