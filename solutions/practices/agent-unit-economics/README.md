@@ -53,3 +53,5 @@ summary: Практика измерения стоимости принятог
 - [Разбор статьи Uber об оценке навыков](../../../docs/sources/uber-optimizing-agent-skills.md).
 
 - [Vibe PPM, раздел 8](../../../docs/sources/vibe-ppm.md) — управленческий контекст оценки затрат и подтверждения выгод.
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Open-weight models (Trial, № 16); Local coding models (Assess, № 30); Blanket frontier model usage (Caution, № 40); Coding throughput as a measure of productivity (Caution, № 41). Рекомендации автора не меняют наш статус или результаты.

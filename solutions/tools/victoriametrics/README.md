@@ -41,3 +41,5 @@ VictoriaMetrics хранит и обслуживает запросы к вре�
 - [Документация](https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/).
 - [Документация](https://docs.victoriametrics.com/victoriametrics/keyconcepts/).
 - [Разбор источника](../../../docs/sources/ai-disrupt-pslc.md).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — VictoriaMetrics (Adopt, № 46). Рекомендации автора не меняют наш статус или результаты.

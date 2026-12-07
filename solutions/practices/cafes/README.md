@@ -51,3 +51,9 @@ CAFE(S) помогает проверять уже собранный конте
 - [Разбор программы Atlassian](../../../docs/sources/atlassian-state-of-ai-sdlc.md).
 
 - Смежная практика — [Context Engineering](../context-engineering/README.md): управление составом входных данных; CAFE(S) остаётся способом оценки их качества.
+
+### Связь с управлением знаниями
+
+Fidelity и Security проверяются в уже выбранном контексте; предварительное управление источниками, в том числе актуальностью и правами доступа, относится к [RAG Knowledge Governance](../rag-knowledge-governance/README.md).
+
+Источник: [Pragmatic KM Guide](../../../docs/sources/pragmatic-km-guide.md).

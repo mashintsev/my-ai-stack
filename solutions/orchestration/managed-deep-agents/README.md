@@ -55,3 +55,5 @@ summary: Управляемый Deep Agents harness с инструментам�
 - [Официальная документация или репозиторий](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview).
 - [Структура проекта](https://docs.langchain.com/langsmith/python/managed-deep-agents-project-structure).
 - [Развёртывание](https://docs.langchain.com/langsmith/python/managed-deep-agents-deploy).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Managed agents runtime (Trial, № 15). Рекомендации автора не меняют наш статус или результаты.

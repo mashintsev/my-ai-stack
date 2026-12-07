@@ -40,3 +40,11 @@ summary: Переиспользование подтверждённых реш�
 
 - [Оригинал](https://kkts.ai/methodology/data-flywheel).
 - [Разбор справочника Oper8](../../../docs/sources/oper8-methodology.md).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Feedback flywheel (Trial, № 11); Agent suggestion box (Assess, № 25). Рекомендации автора не меняют наш статус или результаты.
+
+### Дефицит знаний
+
+В [Demand-Driven Context](../demand-driven-context/README.md) сигнал для пополнения базы — диагностированный недостаток проверенного доменного знания. Не всякий отказ агента вызван отсутствием документа; разные причины нужно размечать отдельно.
+
+Источник: [Pragmatic KM Guide](../../../docs/sources/pragmatic-km-guide.md).

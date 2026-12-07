@@ -82,3 +82,5 @@ state graph, [OpenClaw Enterprise](../openclaw-enterprise/) управляет a
 
 - [Python samples](https://github.com/temporalio/samples-python).
 - [Исходный код server](https://github.com/temporalio/temporal).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Temporal (Trial, № 54). Рекомендации автора не меняют наш статус или результаты.

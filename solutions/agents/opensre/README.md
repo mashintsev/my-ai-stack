@@ -65,3 +65,5 @@ OpenSRE — открытый CLI-агент для анализа неуспеш
 - [Официальный сайт](https://www.opensre.com/).
 - [README релиза](https://github.com/Tracer-Cloud/opensre/blob/v0.1.2026.12.7/README.md).
 - [Лицензия](https://github.com/Tracer-Cloud/opensre/blob/v0.1.2026.12.7/LICENSE).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Production-aware coding agents (Assess, № 32). Рекомендации автора не меняют наш статус или результаты.

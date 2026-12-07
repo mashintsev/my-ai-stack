@@ -81,3 +81,5 @@ Claude Code — независимое ревью изменений (`codex rev
 - Документация: https://developers.openai.com/codex
 - Codex Web: https://chatgpt.com/codex
 - Security & Privacy: https://openai.com/security-and-privacy/
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — OpenAI Codex (Adopt, № 69). Рекомендации автора не меняют наш статус или результаты.

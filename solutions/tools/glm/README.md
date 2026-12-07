@@ -76,3 +76,5 @@ self-hosting подтверждается; пригодность конкрет
 
 - [AI-Disrupt PDLC whitepaper, раздел 8.2, с. 139](https://aipdlc.ru/documents/ru/whitepaper_full_ru.pdf).
 - [Технический отчёт](https://arxiv.org/abs/2602.15763).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — GLM (Assess, № 93). Рекомендации автора не меняют наш статус или результаты.

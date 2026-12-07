@@ -82,3 +82,5 @@ security failure modes.
 
 - [Документация](https://www.promptfoo.dev/docs/intro/).
 - [Примеры](https://github.com/promptfoo/promptfoo/tree/main/examples).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Promptfoo (Trial, № 110). Рекомендации автора не меняют наш статус или результаты.

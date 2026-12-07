@@ -50,3 +50,5 @@ summary: Выбор между обычной автоматизацией и п
 
 - [Авторская статья](https://collinwilkins.com/articles/ai-model-selection).
 - [Разбор источника](../../../docs/sources/ai-model-selection.md).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Small language models (Trial, № 19). Рекомендации автора не меняют наш статус или результаты.

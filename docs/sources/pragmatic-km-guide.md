@@ -1,0 +1,53 @@
+# Прагматичный гайд по управлению знаниями (Pragmatic KM Guide)
+
+- **Тип:** публичная пополняемая база практик управления знаниями, коллективный редакционный проект.
+- **Источник и атрибуция:** [Pragmatic KM Guide](https://pragmatic-km-guide.ru/) (авторы и редакционное сообщество указаны на оригинале).
+- **Дата:** главная страница содержит метаданные обновления 29.08.2026; изучена 07.12.2026. Это не единая дата публикации всех статей.
+- **Лицензия материала:** [CC BY-SA 4.0](https://pragmatic-km-guide.ru/LICENSE.html). Здесь приведены собственный анализ, пересказ идей и ссылки, а не копии страниц.
+- **Охват:** доступны и получены 52 HTML-страницы по внутренним ссылкам. Детально разобраны пять страниц подраздела «ИИ в управлении знаниями», раздел реестра ADR и AI-часть статьи о первых задачах онбординга; остальные страницы проверены по тематике и наличию прямых AI-связей. Внешние ссылки изучались выборочно для подтверждения решений. Видеозаписи, обсуждения сообщества и все внешние материалы гайда не изучались.
+
+## Основные идеи и выводы
+
+1. [Введение в AI KM](https://pragmatic-km-guide.ru/practices/ai-km/README.html) связывает качество AI с состоянием корпоративных знаний, а не только с размером модели. Практический вывод: сначала оценить пригодность источников, затем retrieval, затем ответ и действие агента.
+2. [GIGO и RAG](https://pragmatic-km-guide.ru/practices/ai-km/gigo-problem.html) выделяет противоречащие версии, неуправляемый импорт, недостаток метаданных и отсутствие владельцев. Отдельная задача — подтверждать актуальность, применимость к задаче и авторизацию извлечения; векторное сходство не заменяет контроль доступа.
+3. [Семантическая нарезка и GraphRAG](https://pragmatic-km-guide.ru/practices/ai-km/ontology-graph-rag.html) предлагает сохранять структуру документа и использовать типизированные графовые связи для сложных вопросов. Структурная нарезка, онтологическая модель и конкретная реализация GraphRAG — разные решения. Доказательства абсолютной точности не приведены.
+4. [AI in SDLC](https://pragmatic-km-guide.ru/practices/ai-km/ai-in-sdlc.html) и [реестр ADR](https://pragmatic-km-guide.ru/practices/knowledge-registration/registration/architecture.html) дополняют друг друга: связывать архитектурные записи с кодом и проверками; разделять rationale, действующие инструкции и обязательный enforcement. Статусы и замещение важны и для retrieval. Черновик, созданный по Git-диффу, не восстанавливает автоматически реальные причины решения.
+5. [Continuous Documentation](https://pragmatic-km-guide.ru/practices/ai-km/continuous-documentation.html) предлагает создавать черновики по выявленным пробелам или разрешённым рабочим материалам с проверкой владельцем. [DDC, arXiv:2603.14057](https://arxiv.org/abs/2603.14057) — первичная работа о формировании знаний через диагностированные отказы агента. Это исследовательская методика, а не доказанный универсальный алгоритм сходимости.
+6. [Первые задачи онбординга](https://pragmatic-km-guide.ru/practices/onboarding/starter-tasks.html) различают закрытие задачи и способность человека объяснить решение. Для агентной разработки важно явно задавать уровень делегирования ИИ и сохранять обратную связь наставника.
+7. [Извлечение уроков](https://pragmatic-km-guide.ru/practices/lessons-learned/README.html) и [фиксация знаний](https://pragmatic-km-guide.ru/practices/knowledge-registration/README.html) поддерживают жизненный цикл знаний: регистрация, проверка, использование, уточнение и назначение ответственного. AI-специфическое применение этих принципов — наша гипотеза, не отчёт авторов гайда.
+
+## Сверка с каталогом
+
+| Компонент или идея | Роль | Действие и основание |
+|---|---|---|
+| GIGO, пре-RAG аудит, метаданные, владельцы и версии | Управление пригодностью корпуса | Создана [RAG Knowledge Governance](../../solutions/practices/rag-knowledge-governance/README.md): слой управления до retrieval, а не только проверка итогового контекста. |
+| Content-aware chunking и обогащение фрагментов | Индексация документов | Создана [Structure-aware chunking](../../solutions/practices/structure-aware-chunking/README.md); подтверждение общих методов — [Azure Architecture Center: chunking](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-chunking-phase) и [enrichment](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-enrichment-phase). |
+| Онтологический RAG, multi-hop retrieval | Гибридный поиск по сущностям и связям | Создана [Ontology-based RAG](../../solutions/practices/ontology-based-rag/README.md); шире анализа графа зависимостей кода. |
+| Demand-Driven Context | Целенаправленное восполнение дефицита знаний | Создана [DDC](../../solutions/practices/demand-driven-context/README.md) по первичному препринту; отдельно от оптимизации текущего контекста и повторного использования корректировок. |
+| ADR, Docs-as-Code, Continuous ADR | Управление архитектурным контекстом и проверка соблюдения | Создана [Agent-ready ADR governance](../../solutions/practices/agent-ready-adr/README.md); не меняет действующие ADR репозитория. |
+| Первые задачи и AI-помощь | Обучение с проверяемым пониманием | Создана [AI-assisted engineering onboarding](../../solutions/practices/ai-assisted-onboarding/README.md). |
+| cADR | Черновики архитектурных решений по Git | Создана [карточка](../../solutions/asdlc/cadr/README.md), официальный README подтверждает CLI, MADR, интеграцию LLM, MIT. |
+| adr-kit | Поиск, написание и проверка ADR | Создана [карточка](../../solutions/asdlc/adr-kit/README.md), MIT по официальному README. |
+| adr-governance | Схемы и жизненный цикл архитектурных решений | Создана [карточка](../../solutions/asdlc/adr-governance/README.md), MIT по официальному README. Отличается от ADR-review и cADR. |
+| Microsoft GraphRAG | Исследовательская реализация графового поиска | Создана [карточка](../../solutions/frameworks/microsoft-graphrag/README.md), MIT по LICENSE; официальный репозиторий указывает режим сопровождения. |
+| KGRAG | Структурный retrieval с происхождением | Создана [карточка](../../solutions/frameworks/kgrag/README.md); **Elastic-2.0**, не следует считать MIT/Apache-подобным OSS. |
+| Continuous Documentation, Drafting Assistant, Conversational Extraction | Поддержка базы знаний с человеческим утверждением | Обновлена [Agent-maintained knowledge bases](../../solutions/practices/agent-maintained-knowledge-bases/README.md). Обработка коммуникаций требует разрешения и контроля данных; не отдельный продукт. |
+| GIGO и качество выдаваемого контекста | Диагностика контекста | Дополнены [Context Engineering](../../solutions/practices/context-engineering/README.md) и [CAFE(S)](../../solutions/practices/cafes/README.md); граница с новым governance корпуса. |
+| DDC и lessons learned | Обратная связь | Дополнена [Decision Feedback Loop](../../solutions/practices/decision-feedback-loop/README.md): отличать подтверждённый дефицит информации от иных ошибок. |
+| Docs-as-Code и граф знаний о репозитории | Документирование кода и поиск зависимостей | Дополнены [OpenWiki](../../solutions/asdlc/openwiki/README.md) и [Graph-grounded codebase reasoning](../../solutions/practices/graph-grounded-codebase-reasoning/README.md). |
+| ADR enforcement и общие правила | Ограничения реализации | Дополнена [Enterprise Harness](../../solutions/practices/enterprise-harness/README.md); текстовые инструкции не являются принудительной проверкой. |
+| Проверка черновиков человеком | Реальная приёмка | Дополнена [Risk-tiered human oversight](../../solutions/practices/risk-tiered-human-oversight/README.md). |
+| ai-adr-review-demo | Демонстрационный стенд | Пропущен как самостоятельное решение: [авторский репозиторий](https://github.com/shinglyu/ai-adr-review-demo) прямо описывает демонстрацию Copilot review; полезная ссылка для изучения Agent-ready ADR, не готовый продукт. |
+| ThinkWork | Пример модели памяти и графа | Требует проверки: официальный [раздел документации](https://docs.thinkwork.ai/concepts/knowledge/knowledge-graph/) не удалось получить в текущем сеансе. |
+| AXKH (TecAce) | Кейс применения онтологического RAG | [Материал вендора](https://www.tecace.com/post/from-12-000-scattered-documents-to-a-living-knowledge-graph-building-axkh-on-ontology-based-rag) доступен; самостоятельная поставка, лицензия и технические характеристики инструмента для пилота не установлены. Не создана карточка продукта. |
+| BroadNet KB Quality Engine, Brainfish | Примеры сопровождения качества знаний | [Публикация BroadNet](https://www.broadnet.ai/blog/knowledge-graphs-vs-vector-rag) и ссылка на Brainfish — контекст практики. Не установлены отдельно распространяемый компонент, спецификация и условия для сравнимого пилота. |
+| HyGRAG, KAIR | Исследовательские подходы | [HyGRAG](https://arxiv.org/abs/2606.18075), [KAIR](https://arxiv.org/abs/2601.16462): подтверждены записи препринтов, полноценное изучение методов и воспроизводимости не проводилось; отдельные карточки отложены. |
+| Claude Code, Cursor, Devin, GitHub Copilot, Cerebrum | Примеры coding agents | Упомянуты для контекста, без самостоятельного исследования характеристик. Claude Code, Cursor и Devin уже есть; название Cerebrum не идентифицировано однозначно; новых карточек по случайным упоминаниям нет. |
+| Confluence, Notion, SharePoint, Slack, Teams, Jira, Linear, Zoom | Источники и рабочие поверхности | Не описаны как сравниваемые AI-решения; существующие карточки не переписаны, отсутствующие не добавлены. |
+| Общие практики онбординга, найма, KM, коммуникации, картирования знаний и Knowledge-Centered Support | Организационный фундамент | Вне непосредственного объёма каталога AI-стека, за исключением специально выделенных AI-сценариев и связей с существующими карточками. |
+
+## Ограничения и проверка утверждений
+
+Гайд явно описывает AI-раздел как развивающийся. Проценты неуспешных RAG-проектов, безусловная превосходящая точность графового поиска, гарантии качества автоматического документирования и заявленные количественные результаты коммерческих кейсов не принимаются за доказанные универсальные свойства. Для нового пилота необходимо сравнение с baseline на фиксированном наборе задач и независимая оценка.
+
+Назначение и лицензии пяти новых инструментов сверены с их публичными README и, для Microsoft GraphRAG, файлом LICENSE; это не runtime-проверка и не юридическое заключение. Доступ к GitHub API был ограничен rate limit, поэтому использованы публичные страницы самих официальных репозиториев. Содержимое гайда получено HTTPS с проверкой сертификата через актуальный DNS-адрес при локальном сбое разрешения имени. Собственных испытаний и измерений нет.

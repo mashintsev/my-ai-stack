@@ -50,3 +50,5 @@ summary: Архитектура агента с прямыми вызовами 
 - [AI-Disrupt PDLC, раздел 2.10: длительные сессии и их передача](../../../docs/sources/aipdlc-whitepaper.md). Дополняет описание цикла требованиями к сохранению прогресса и свидетельств проверки между сессиями.
 
 - См. [Context Engineering](../context-engineering/README.md) и [статью Anthropic](../../../docs/sources/anthropic-context-engineering.md): сокращение истории, внешние заметки и отдельные рабочие контексты рассматриваются как разные способы сохранения связности.
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Coding harness for general-purpose agents (Trial, № 10); Unattended overnight agentic builds (Trial, № 23). Рекомендации автора не меняют наш статус или результаты.

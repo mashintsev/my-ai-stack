@@ -109,3 +109,6 @@ Business / Enterprise) — в т.ч. Shield (маскирование секре
 - Релизы: https://github.com/rtk-ai/rtk/releases
 - Changelog: https://github.com/rtk-ai/rtk/blob/master/CHANGELOG.md
 - RTK Pro: https://pro.rtk-ai.app/pricing
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Naive context compression (Caution, № 44). Рекомендации автора не меняют наш статус или результаты.
+Предупреждение касается безусловного сжатия: проверять сохранность существенного вывода, влияние на кэширование и полную стоимость принятой задачи, а не только число токенов.

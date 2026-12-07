@@ -44,3 +44,5 @@ summary: Проверяемый комплект свидетельств исп
 
 - [Оригинал руководства](https://aipdlc.ru/documents/ru/whitepaper_full_ru.pdf).
 - [Разбор источника](../../../docs/sources/aipdlc-whitepaper.md).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Agent pipeline responsibility (Assess, № 24). Рекомендации автора не меняют наш статус или результаты.

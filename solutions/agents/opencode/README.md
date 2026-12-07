@@ -78,3 +78,5 @@ Open-source coding-agent под MIT с терминальным интерфей
 
 - [Сайт OpenCode](https://opencode.ai/).
 - [Лицензия MIT](https://github.com/anomalyco/opencode/blob/dev/LICENSE).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — OpenCode (Adopt, № 70). Рекомендации автора не меняют наш статус или результаты.

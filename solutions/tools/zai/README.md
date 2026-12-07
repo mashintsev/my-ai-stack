@@ -98,3 +98,5 @@ GLM-5.2» на собственном бенчмарке; GLM-5 — SWE-bench Ve
 - Политика конфиденциальности: https://docs.z.ai/legal-agreement/privacy-policy.md
 - GLM-5 (веса, лицензия): https://github.com/zai-org/GLM-5
 - Модели на Hugging Face: https://huggingface.co/zai-org
+
+Внешняя оценка: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md), Assess для семейства GLM (позиция 93). Не означает результаты собственного пилота.

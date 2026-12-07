@@ -49,3 +49,5 @@ summary: Методика проектирования компактных на
 
 - [Репозиторий](https://github.com/mgechev/skills-best-practices).
 - [Спецификация Agent Skills](https://agentskills.io/specification).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Agent instruction bloat (Caution, № 36). Рекомендации автора не меняют наш статус или результаты.

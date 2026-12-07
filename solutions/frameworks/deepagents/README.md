@@ -91,3 +91,5 @@ sandbox и явным recovery после перезапуска. Сравнит
 
 - [Исходный код и лицензия](https://github.com/langchain-ai/deepagents).
 - [LangGraph как нижележащий runtime](../../orchestration/langgraph/).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Deep Agents (Trial, № 106). Рекомендации автора не меняют наш статус или результаты.

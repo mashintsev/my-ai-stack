@@ -45,3 +45,5 @@ summary: Практика публикации, оценки и улучшени
 - [Разбор источника](../../../docs/sources/uber-optimizing-agent-skills.md).
 
 - [cc-skill-usage](../../tools/cc-skill-usage/README.md) — кандидат для ретроспективного учёта наблюдаемых вызовов навыков; частота не подтверждает полезность.
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Self-improving harness (Trial, № 18); Agent skill cognitive surrender (Caution, № 37). Рекомендации автора не меняют наш статус или результаты.

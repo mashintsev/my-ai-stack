@@ -80,3 +80,5 @@ specs обновляются. Поддерживает множество coding
 
 - [Документация](https://openspec.dev/docs).
 - [Исходный код](https://github.com/Fission-AI/OpenSpec).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — OpenSpec (Trial, № 82). Рекомендации автора не меняют наш статус или результаты.

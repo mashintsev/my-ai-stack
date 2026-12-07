@@ -108,3 +108,5 @@ Maven/Gradle, Node.js + npm/pnpm, Docker (детали и ограничения
 - Безопасность: https://mise.jdx.dev/security.html
 - Установка: https://mise.jdx.dev/installing-mise.html
 - Бэкенды: https://mise.jdx.dev/dev-tools/backends/
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — mise (Adopt, № 68). Рекомендации автора не меняют наш статус или результаты.

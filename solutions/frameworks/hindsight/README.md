@@ -44,3 +44,5 @@ Hindsight хранит память в PostgreSQL и предоставляет 
 - [Механизм поиска Recall](https://hindsight.ai/oss/developer/api/recall).
 - [Варианты развёртывания](https://hindsight.ai/oss/cloud-enterprise/overview).
 - [Конфигурация API](https://hindsight.ai/oss/developer/configuration).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Hindsight (Assess, № 113). Рекомендации автора не меняют наш статус или результаты.

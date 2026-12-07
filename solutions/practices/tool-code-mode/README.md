@@ -48,3 +48,5 @@ summary: Практика пакетного выполнения повторя
 - [Разбор источника](../../../docs/sources/uber-efficient-software-factory.md).
 - [Разбор статьи Uber об оценке навыков](../../../docs/sources/uber-optimizing-agent-skills.md).
 - [Разбор статьи Cloudflare](../../../docs/sources/cloudflare-code-mode.md).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Programmatic tool calling (Assess, № 33). Рекомендации автора не меняют наш статус или результаты.

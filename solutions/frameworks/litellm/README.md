@@ -76,3 +76,5 @@ fallback-политики, бюджеты и отключение логиров
 
 - [AI-Disrupt PDLC whitepaper, разделы 4.1 и 8.2, с. 72–73 и 139](https://aipdlc.ru/documents/ru/whitepaper_full_ru.pdf).
 - [Документация LiteLLM](https://docs.litellm.ai/).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — LiteLLM (Trial, № 50). Рекомендации автора не меняют наш статус или результаты.

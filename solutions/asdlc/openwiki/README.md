@@ -64,3 +64,11 @@ Markdown в `openwiki/` и управляемый блок в `AGENTS.md`, ко�
 
 - [Документация OpenWiki](https://docs.langchain.com/oss/openwiki/overview).
 - [Репозиторий и лицензия](https://github.com/langchain-ai/openwiki).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — OpenWiki (Trial, № 83). Рекомендации автора не меняют наш статус или результаты.
+
+### Актуальность и утверждение
+
+Практика Docs-as-Code связывает обновление документации с изменением кода; автоматически сгенерированный текст — кандидат на проверку, а не новое действующее знание. См. [Agent-ready ADR](../../practices/agent-ready-adr/README.md).
+
+Источник: [Pragmatic KM Guide](../../../docs/sources/pragmatic-km-guide.md).

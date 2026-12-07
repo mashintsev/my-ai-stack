@@ -63,3 +63,11 @@ summary: Управление составом рабочего контекст
 
 - [Инженерная статья Anthropic, 29.09.2025](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents).
 - [Разбор источника](../../../docs/sources/anthropic-context-engineering.md).
+
+Внешний контекст: [Thoughtworks Technology Radar, Vol. 35](../../../docs/sources/thoughtworks-technology-radar-vol-35.md) — Progressive context disclosure (Adopt, № 5); Subagents for better context management (Trial, № 21); AI-driven documentation sprawl (Caution, № 39). Рекомендации автора не меняют наш статус или результаты.
+
+### Качество корпуса и выдача
+
+Для RAG полезно отделить подготовку корпуса от формирования рабочего контекста: [RAG Knowledge Governance](../rag-knowledge-governance/README.md) отвечает за версии, владельцев и область применения; [Structure-aware chunking](../structure-aware-chunking/README.md) — за границы и происхождение фрагментов.
+
+Источник: [Pragmatic KM Guide](../../../docs/sources/pragmatic-km-guide.md).
