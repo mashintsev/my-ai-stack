@@ -2,13 +2,13 @@
 title: mise
 slug: mise
 category: tools
-status: evaluating
+status: adopted
 tags: [dev-environment, java, node, toolchain, task-runner, mcp, claude-code, hooks, cli, rust]
 homepage: https://mise.jdx.dev
 license: MIT
-version_tested:
+version_tested: "2026.12.7"
 added: 2026-11-22
-review_by: 2026-12-21
+review_by: 2027-03-14
 summary: Менеджер версий dev-инструментов, переменных окружения и задач из одного mise.toml — с MCP-сервером и хуком для Claude Code.
 ---
 
@@ -66,7 +66,7 @@ mise (mise-en-place, «meez») — CLI на Rust от jdx, open source под MI
 
 ## Как используем
 
-Статус — пилот (ADR-mise-0001 принят 2026-11-23). Целевой стек: Java +
+Принят для управления версиями CLI. В пилоте остаётся стек Java +
 Maven/Gradle, Node.js + npm/pnpm, Docker (детали и ограничения — в ADR).
 Стартовые конфиги — в [`adapted/`](adapted/). Схема:
 
@@ -92,7 +92,8 @@ Maven/Gradle, Node.js + npm/pnpm, Docker (детали и ограничения
 
 | ADR | Решение | Статус |
 |-----|---------|--------|
-| [0001](adr/0001-mise.md) | Пробовать mise | accepted |
+| [0001](adr/0001-mise.md) | Пробовать mise | superseded |
+| [0002](adr/0002-adopt.md) | Принять mise для управления версиями CLI | accepted |
 
 ## Результаты
 

@@ -1,10 +1,10 @@
 ---
 id: ADR-claude-code-0001
 title: Пробовать Claude Code
-status: proposed        # proposed | accepted | rejected | superseded
+status: superseded        # proposed | accepted | rejected | superseded
 date: 2026-11-25
 supersedes:
-superseded_by:
+superseded_by: ADR-claude-code-0002
 ---
 
 # ADR-claude-code-0001: Пробовать Claude Code

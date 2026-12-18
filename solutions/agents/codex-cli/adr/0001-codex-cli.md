@@ -1,10 +1,10 @@
 ---
 id: ADR-codex-cli-0001
 title: Пробовать Codex CLI
-status: proposed
+status: superseded
 date: 2026-11-25
 supersedes:
-superseded_by:
+superseded_by: ADR-codex-cli-0002
 ---
 
 # ADR-codex-cli-0001: Пробовать Codex CLI

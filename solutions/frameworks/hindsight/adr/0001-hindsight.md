@@ -1,10 +1,10 @@
 ---
 id: ADR-hindsight-0001
 title: Пробовать Hindsight
-status: proposed        # proposed | accepted | rejected | superseded
+status: superseded        # proposed | accepted | rejected | superseded
 date: 2026-12-04
 supersedes:
-superseded_by:
+superseded_by: ADR-hindsight-0002
 ---
 
 # ADR-hindsight-0001: Пробовать Hindsight

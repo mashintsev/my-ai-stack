@@ -2,16 +2,17 @@
 
 <!-- Сгенерировано scripts/catalog.py — не редактировать вручную. -->
 
-Всего: **289** · adopted: 1 · evaluating: 5 · candidate: 283
+Всего: **294** · adopted: 2 · evaluating: 8 · candidate: 284
 
 ## tools
 
 | Решение | Статус | Описание | Теги | ADR | Применений | Пересмотр |
 |---------|--------|----------|------|-----|------------|-----------|
+| [mise](solutions/tools/mise/) | `adopted` | Менеджер версий dev-инструментов, переменных окружения и задач из одного mise.toml — с MCP-сервером и хуком для Claude Code. | dev-environment, java, node, toolchain, task-runner, mcp, claude-code, hooks, cli, rust | 2 | 1 | 2027-03-14 |
 | [RTK (Rust Token Killer)](solutions/tools/rtk/) | `adopted` | CLI-прокси на Rust, который через хук переписывает shell-команды агента и сжимает их вывод до попадания в контекст. | claude-code, token-optimization, context-management, hooks, cli, rust | 2 | 1 | 2027-02-23 |
 | [Claude Code](solutions/tools/claude-code/) | `evaluating` | Агентный ассистент Anthropic для разработки — терминал, IDE, desktop, веб, Slack и CI — с CLAUDE.md, хуками, скиллами, сабагентами, плагинами и MCP. | coding-agent, cli, ide, mcp, hooks, skills, subagents, anthropic | 1 | 0 | 2026-12-23 |
+| [Context Mode](solutions/tools/context-mode/) | `evaluating` | Локальный MCP-плагин, который индексирует объёмный вывод инструментов и возвращает агенту нужные фрагменты. | context-management, token-optimization, mcp, hooks, codex, claude-code | 2 | 0 | 2027-01-14 |
 | [Kimi (Moonshot AI)](solutions/tools/kimi/) | `evaluating` | Модели Kimi (K3, K3.1 Pro, открытые веса K3/K2.x) и агент Kimi Code CLI от Moonshot AI; есть Anthropic-совместимый endpoint для Claude Code. | llm, multimodal, long-context, openai-compatible, model-provider, open-weight, coding-agent, anthropic-compatible-api, claude-code, moonshot | 1 | 0 | 2026-12-23 |
-| [mise](solutions/tools/mise/) | `evaluating` | Менеджер версий dev-инструментов, переменных окружения и задач из одного mise.toml — с MCP-сервером и хуком для Claude Code. | dev-environment, java, node, toolchain, task-runner, mcp, claude-code, hooks, cli, rust | 1 | 0 | 2026-12-21 |
 | [OpenAI Codex](solutions/tools/codex/) | `evaluating` | Агент для разработки от OpenAI — open source CLI, IDE-расширение, desktop и облачные задачи — включён в планы ChatGPT, умеет ревью PR. | coding-agent, cli, ide, cloud-agent, code-review, mcp, openai, rust | 1 | 0 | 2026-12-23 |
 | [Z.ai (GLM)](solutions/tools/zai/) | `evaluating` | Модели GLM (GLM-5.x, открытые веса) от Z.ai и подписка GLM Coding Plan для Claude Code, Codex, Cline и других агентов через Anthropic-совместимый endpoint. | model-provider, open-weight, anthropic-compatible-api, claude-code, coding-plan, zhipu | 1 | 0 | 2026-12-23 |
 | [1Password](solutions/tools/1password/) | `candidate` | Коммерческий менеджер секретов с CLI, Service Accounts и self-hosted Connect API для apps и агентов. | secrets, credentials, service-accounts, cli, kubernetes, proprietary | 1 | 0 | 2027-02-24 |
@@ -31,6 +32,7 @@
 | [Backstage](solutions/tools/backstage/) | `candidate` | Портал разработчика с каталогом компонентов, владельцев и связей между системами. | developer-portal, catalog, inventory, governance | 1 | 0 | 2027-02-24 |
 | [Baserow](solutions/tools/baserow/) | `candidate` | Open-core no-code database и data backbone с API, приложениями, автоматизациями и self-hosted deployment. | database, no-code, data-backbone, internal-tools, self-hosted | 1 | 0 | 2027-02-23 |
 | [Beads](solutions/tools/beads/) | `candidate` | Хранилище задач и их зависимостей для разработки с агентами. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
+| [billion-context](solutions/tools/billion-context/) | `candidate` | Прокси для ИИ-агентов, который заменяет фрагменты истории диалога сводками и восстанавливает исходные сообщения по запросу модели. | context-management, context-compression, coding-agent, proxy, codex, claude-code, opencode | 1 | 0 | 2027-03-18 |
 | [Braintrust](solutions/tools/braintrust/) | `candidate` | Платформа трассировки и оценки с ассистентом Loop для исследования проблем и подготовки evals. | evals, observability, datasets, agent-improvement | 1 | 0 | 2027-02-24 |
 | [CALM](solutions/tools/calm/) | `candidate` | Машиночитаемое описание архитектуры. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [Caveman](solutions/tools/caveman/) | `candidate` | Навык для кратких ответов и локальный прокси для сокращения вывода инструментов coding-агентов. | agent-skills, local-proxy, context-compression, token-cost | 1 | 0 | 2027-03-02 |
@@ -146,6 +148,7 @@
 
 | Решение | Статус | Описание | Теги | ADR | Применений | Пересмотр |
 |---------|--------|----------|------|-----|------------|-----------|
+| [Hindsight](solutions/frameworks/hindsight/) | `evaluating` | Слой долговременной памяти агентов на PostgreSQL с извлечением фактов, гибридным поиском и синтезом ответов. | agent-memory, long-term-memory, hybrid-search, postgresql, mcp, self-hosted | 2 | 0 | 2027-01-14 |
 | [AG-UI](solutions/frameworks/ag-ui/) | `candidate` | Открытый event-based протокол между агентным backend и пользовательским интерфейсом. | agent-ui, protocol, events, human-in-the-loop, aipdlc | 1 | 0 | 2027-02-23 |
 | [Agent Client Protocol (ACP)](solutions/frameworks/agent-client-protocol/) | `candidate` | Протокол взаимодействия клиентских приложений и coding-агентов. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [Agent Plugins](solutions/frameworks/agent-plugins/) | `candidate` | Открытая спецификация упаковки расширений агентов. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
@@ -160,7 +163,6 @@
 | [Google Agent Development Kit](solutions/frameworks/google-adk/) | `candidate` | SDK Google для агентов, workflow и локальной отладки взаимодействий. | agent-sdk, workflows, multi-agent, debugging | 1 | 0 | 2027-02-24 |
 | [Graphiti](solutions/frameworks/graphiti/) | `candidate` | Открытый framework для temporal context graphs с историей фактов, provenance и гибридным поиском. | agent-memory, temporal-graph, knowledge-graph, provenance, neo4j | 1 | 0 | 2027-02-23 |
 | [Haystack](solutions/frameworks/haystack/) | `candidate` | Python-фреймворк для компонентных RAG-пайплайнов, поиска и агентов. | rag, pipelines, retrieval, agent-sdk | 1 | 0 | 2027-02-24 |
-| [Hindsight](solutions/frameworks/hindsight/) | `candidate` | Слой долговременной памяти агентов на PostgreSQL с извлечением фактов, гибридным поиском и синтезом ответов. | agent-memory, long-term-memory, hybrid-search, postgresql, mcp, self-hosted | 1 | 0 | 2027-03-04 |
 | [Hugging Face Inference Providers](solutions/frameworks/huggingface-inference-providers/) | `candidate` | Managed inference для open models с HF token, provider selection, fallbacks и OpenAI-compatible chat API. | llm-gateway, inference, open-models, openai-compatible, managed | 1 | 0 | 2027-02-23 |
 | [Kagent](solutions/frameworks/kagent/) | `candidate` | Kubernetes-native framework для размещения агентов. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [KGRAG](solutions/frameworks/kgrag/) | `candidate` | Федеративный слой retrieval по графам, выводимым из формальной структуры источников. | knowledge-graph, retrieval, provenance, rag | 1 | 0 | 2027-03-07 |
@@ -185,12 +187,12 @@
 
 | Решение | Статус | Описание | Теги | ADR | Применений | Пересмотр |
 |---------|--------|----------|------|-----|------------|-----------|
+| [Claude Code](solutions/agents/claude-code/) | `evaluating` | Агентный coding-инструмент с инженерным циклом, инструментами, hooks, MCP и несколькими поверхностями запуска. | coding-agent, cli, agent-harness, mcp, hooks, aipdlc | 2 | 0 | 2027-01-14 |
+| [Codex CLI](solutions/agents/codex-cli/) | `evaluating` | Открытый локальный coding-agent OpenAI с CLI, IDE и desktop-поверхностями, sandbox и облачными моделями. | coding-agent, cli, agent-harness, sandbox, open-source | 2 | 0 | 2027-01-14 |
 | [Aider](solutions/agents/aider/) | `candidate` | Открытый терминальный coding-agent с Git-интеграцией и поддержкой облачных и локальных моделей. | coding-agent, cli, open-source, local-llm, git, aipdlc | 1 | 0 | 2027-02-23 |
 | [Awesome Codex Subagents](solutions/agents/awesome-codex-subagents/) | `candidate` | Коллекция шаблонов конфигураций специализированных субагентов Codex для инженерных задач. | codex, subagents, agent-config, developer-tools, specialization | 1 | 0 | 2027-03-07 |
 | [AWS Ops Agent (AWS DevOps Agent)](solutions/agents/aws-ops-agent/) | `candidate` | Управляемый сервис анализа эксплуатационных инцидентов. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [Claude BugHunter](solutions/agents/claude-bughunter/) | `candidate` | Набор скиллов Claude Code для bug bounty и внешнего red teaming, включая разбор находок и подготовку отчётов. | agent-skills, claude-code, appsec, bug-bounty, red-team, reporting | 1 | 0 | 2027-02-24 |
-| [Claude Code](solutions/agents/claude-code/) | `candidate` | Агентный coding-инструмент с инженерным циклом, инструментами, hooks, MCP и несколькими поверхностями запуска. | coding-agent, cli, agent-harness, mcp, hooks, aipdlc | 1 | 0 | 2027-02-23 |
-| [Codex CLI](solutions/agents/codex-cli/) | `candidate` | Открытый локальный coding-agent OpenAI с CLI, IDE и desktop-поверхностями, sandbox и облачными моделями. | coding-agent, cli, agent-harness, sandbox, open-source | 1 | 0 | 2027-02-23 |
 | [DeepCode (HKUDS)](solutions/agents/deepcode-hku/) | `candidate` | Открытый coding agent с общим локальным сервисом, несколькими интерфейсами и исследовательским направлением Paper2Code. | coding-agent, research, tui, desktop, web, skills, local | 1 | 0 | 2027-03-07 |
 | [Devin](solutions/agents/devin/) | `candidate` | Коммерческий coding-агент Cognition с облачными сессиями, браузерными проверками и подготовкой PR. | coding-agent, asdlc, cloud, sandbox, pull-request, browser-testing | 1 | 0 | 2027-02-24 |
 | [Devin CLI](solutions/agents/devin-cli/) | `candidate` | Локальный coding agent Cognition с терминальным интерфейсом и связью с облачными сессиями Devin. | coding-agent, cli, local-agent, asdlc, agent-harness | 1 | 0 | 2027-03-07 |
@@ -215,6 +217,7 @@
 | [Claude Managed Agents](solutions/orchestration/claude-managed-agents/) | `candidate` | Управляемое исполнение пользовательских агентов Anthropic. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [CrewAI](solutions/orchestration/crewai/) | `candidate` | Python framework для role-based Crews и event-driven Flows с tools, memory, checkpointing и MCP/A2A. | multi-agent, workflows, crews, flows, human-in-the-loop, open-source | 1 | 0 | 2027-02-23 |
 | [Dify](solutions/orchestration/dify/) | `candidate` | Визуальная платформа для сборки и публикации LLM-приложений, агентов и RAG-процессов. | no-code, agent-builder, rag, workflows | 1 | 0 | 2027-02-24 |
+| [Fredrin](solutions/orchestration/fredrin/) | `candidate` | Командная доска для параллельной работы агентов в отдельных Git worktree с согласованием планов и изменений. | coding-agents, git-worktree, kanban, claude-code, codex, mcp, asdlc | 1 | 0 | 2027-03-18 |
 | [Friday Code](solutions/orchestration/friday-code/) | `candidate` | Локальное приложение для координации coding-агентов и проверки изменений в отдельных Git worktree. | coding-agents, multi-agent, git-worktrees, desktop, mcp | 1 | 0 | 2027-03-02 |
 | [Google Cloud Agent Runtime](solutions/orchestration/google-agent-runtime/) | `candidate` | Управляемый runtime Gemini Enterprise Agent Platform для развёртывания и масштабирования агентов. | agent-runtime, google-cloud, deployment, scaling | 1 | 0 | 2027-02-24 |
 | [Jira Cloud](solutions/orchestration/jira-cloud/) | `candidate` | Координирует работу людей и агентов через задачи Jira и историю сессий. | agent-orchestration, asdlc | 1 | 0 | 2027-03-02 |
@@ -261,11 +264,13 @@
 | [LangSmith Evaluation](solutions/asdlc/langsmith-evaluation/) | `candidate` | Наборы данных, оценщики и эксперименты для сравнения версий агента и анализа рабочих запусков. | evals, datasets, regression, prompts | 1 | 0 | 2027-02-24 |
 | [LocalStack](solutions/asdlc/localstack/) | `candidate` | Эмулятор сервисов AWS для локальных интеграционных тестов, проверки инфраструктуры как кода и запуска в CI. | aws, emulation, integration-testing, ci-cd, infrastructure-as-code, mcp | 1 | 0 | 2027-03-04 |
 | [mattpocock/skills](solutions/asdlc/mattpocock-skills/) | `candidate` | Набор навыков разработки с уточнением требований. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
+| [OpenQodex](solutions/asdlc/openqodex/) | `candidate` | Инструмент ревью перед push и в CI, который сочетает статический анализ с независимой проверкой изменений ИИ-агентом. | code-review, cli, static-analysis, github-actions, codex, claude-code | 1 | 0 | 2027-03-18 |
 | [OpenResearch CLI (orx)](solutions/asdlc/openresearch/) | `candidate` | Воспроизводимые параллельные эксперименты в отдельных worktree. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [OpenSpec](solutions/asdlc/openspec/) | `candidate` | Лёгкий iterative spec framework для proposal, specs, design, tasks, implementation и архивирования изменений. | spec-driven-development, brownfield, change-management, agent-skills, open-source | 1 | 0 | 2027-02-23 |
 | [OpenWiki](solutions/asdlc/openwiki/) | `candidate` | CLI LangChain для генерации и обновления Markdown-вики, которую используют coding-агенты. | codebase, documentation, deepagents, knowledge-base | 1 | 0 | 2027-02-24 |
 | [PM Skills Marketplace](solutions/asdlc/pm-skills/) | `candidate` | Набор навыков и цепочек команд для продуктовых исследований, стратегии, спецификаций и запуска. | product-management, agent-skills, discovery, prd, planning | 1 | 0 | 2027-03-03 |
 | [promptfoo](solutions/asdlc/promptfoo/) | `candidate` | MIT CLI и library для evals и red teaming prompts, RAG и agents с assertions и CI/CD-интеграцией. | llm-evals, agent-evals, red-teaming, ci-cd, rag, open-source | 1 | 0 | 2027-02-23 |
+| [Revolte](solutions/asdlc/revolte/) | `candidate` | Платформа для автоматизации разработки от задачи Jira до связанных черновиков PR, тестов и временных окружений. | coding-agent, workflows, orchestration, jira, github, ci-cd | 1 | 0 | 2027-03-18 |
 | [Spec Kit](solutions/asdlc/spec-kit/) | `candidate` | Открытый toolkit для spec-driven development, bug fixing и idea assessment с процессами, gates и agent integrations. | spec-driven-development, planning, coding-agent, workflows, quality-gates | 1 | 0 | 2027-02-23 |
 | [Superpowers](solutions/asdlc/superpowers/) | `candidate` | Набор навыков для последовательной агентной разработки от согласования дизайна до тестирования и приёмки. | agent-skills, specification, planning, tdd, code-review, verification | 1 | 0 | 2027-03-07 |
 | [TestMu AI](solutions/asdlc/testmu-ai/) | `candidate` | Платформа QA с облачной матрицей браузеров и устройств, запуском тестов и управлением проверками. | quality-engineering, browser-testing, ci, cloud | 1 | 0 | 2027-03-04 |

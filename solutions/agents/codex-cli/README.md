@@ -2,13 +2,13 @@
 title: Codex CLI
 slug: codex-cli
 category: agents
-status: candidate
+status: evaluating
 tags: [coding-agent, cli, agent-harness, sandbox, open-source]
 homepage: https://developers.openai.com/codex/cli
 license: Apache-2.0 (CLI); proprietary service
 version_tested:
 added: 2026-11-25
-review_by: 2027-02-23
+review_by: 2027-01-14
 summary: Открытый локальный coding-agent OpenAI с CLI, IDE и desktop-поверхностями, sandbox и облачными моделями.
 ---
 
@@ -36,9 +36,9 @@ Coding-agent OpenAI, который запускается локально, ч�
 
 ## Как используем
 
-Пока не используем. Гипотеза пилота — сравнить Codex CLI и текущий harness на одном
+Локальный агент читает инструкции, вызывает MCP и проверяет изменения каталога. Гипотеза пилота — сравнить Codex CLI и текущий harness на одном
 наборе задач с одинаковыми критериями приёмки, фиксируя разрешения, вмешательства,
-стоимость и результат. Облачную передачу кода и требования аккаунта проверить до пилота.
+стоимость и результат. Облачную передачу кода и требования аккаунта проверить до передачи данных.
 
 ## Альтернативы и сравнение
 
@@ -68,7 +68,8 @@ Coding-agent OpenAI, который запускается локально, ч�
 
 | ADR | Решение | Статус |
 |-----|---------|--------|
-| [0001](adr/0001-codex-cli.md) | Пробовать Codex CLI | proposed |
+| [0001](adr/0001-codex-cli.md) | Пробовать Codex CLI | superseded |
+| [0002](adr/0002-pilot.md) | Начать пилот Codex CLI для правок документации | accepted |
 
 ## Результаты
 

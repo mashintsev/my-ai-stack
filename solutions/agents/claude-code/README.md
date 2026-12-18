@@ -2,13 +2,13 @@
 title: Claude Code
 slug: claude-code
 category: agents
-status: candidate
+status: evaluating
 tags: [coding-agent, cli, agent-harness, mcp, hooks, aipdlc]
 homepage: https://code.claude.com/
 license: Proprietary
 version_tested:
 added: 2026-11-25
-review_by: 2027-02-23
+review_by: 2027-01-14
 summary: Агентный coding-инструмент с инженерным циклом, инструментами, hooks, MCP и несколькими поверхностями запуска.
 ---
 
@@ -74,7 +74,8 @@ browser и CI; поддерживает MCP, CLAUDE.md, skills, hooks и пар�
 
 | ADR | Решение | Статус |
 |-----|---------|--------|
-| [0001](adr/0001-claude-code.md) | Пробовать Claude Code | proposed |
+| [0001](adr/0001-claude-code.md) | Пробовать Claude Code | superseded |
+| [0002](adr/0002-pilot.md) | Начать пилот Claude Code как среды агента | accepted |
 
 ## Результаты
 
