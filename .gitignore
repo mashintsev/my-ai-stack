@@ -17,3 +17,11 @@ website/build/
 website/docs/
 
 .pnpm-store/
+
+
+.codex/
+.claude/
+.kimi-code/
+.zcode/
+.mcp.json
+opencode.json
