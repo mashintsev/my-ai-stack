@@ -2,7 +2,7 @@
 
 <!-- Сгенерировано scripts/catalog.py — не редактировать вручную. -->
 
-Всего: **294** · adopted: 2 · evaluating: 8 · candidate: 284
+Всего: **297** · adopted: 2 · evaluating: 8 · candidate: 287
 
 ## tools
 
@@ -33,6 +33,7 @@
 | [Baserow](solutions/tools/baserow/) | `candidate` | Open-core no-code database и data backbone с API, приложениями, автоматизациями и self-hosted deployment. | database, no-code, data-backbone, internal-tools, self-hosted | 1 | 0 | 2027-02-23 |
 | [Beads](solutions/tools/beads/) | `candidate` | Хранилище задач и их зависимостей для разработки с агентами. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [billion-context](solutions/tools/billion-context/) | `candidate` | Прокси для ИИ-агентов, который заменяет фрагменты истории диалога сводками и восстанавливает исходные сообщения по запросу модели. | context-management, context-compression, coding-agent, proxy, codex, claude-code, opencode | 1 | 0 | 2027-03-18 |
+| [Bizzdesign](solutions/tools/bizzdesign/) | `candidate` | Анализ зависимостей приложений и моделей ИИ, сравнение сценариев изменений и доступ агентов к архитектурным данным через MCP. | enterprise-architecture, ai-governance, portfolio-management, mcp | 1 | 0 | 2027-03-26 |
 | [Braintrust](solutions/tools/braintrust/) | `candidate` | Платформа трассировки и оценки с ассистентом Loop для исследования проблем и подготовки evals. | evals, observability, datasets, agent-improvement | 1 | 0 | 2027-02-24 |
 | [CALM](solutions/tools/calm/) | `candidate` | Машиночитаемое описание архитектуры. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [Caveman](solutions/tools/caveman/) | `candidate` | Навык для кратких ответов и локальный прокси для сокращения вывода инструментов coding-агентов. | agent-skills, local-proxy, context-compression, token-cost | 1 | 0 | 2027-03-02 |
@@ -93,6 +94,7 @@
 | [Lima](solutions/tools/lima/) | `candidate` | CLI для локальных Linux-VM с поддержкой контейнеров и изолированных рабочих сред для coding-агентов. | linux-vm, macos, containers, agent-sandbox, open-source | 1 | 0 | 2027-03-03 |
 | [Linear](solutions/tools/linear/) | `candidate` | Система управления задачами продуктовой разработки с интеграциями coding agents. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
 | [llm-d](solutions/tools/llm-d/) | `candidate` | Стек распределённого inference LLM в Kubernetes. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
+| [Loglane](solutions/tools/loglane/) | `candidate` | Платформа наблюдаемости, через которую агент запрашивает логи, трассы и метрики по MCP для диагностики сбоев. | observability, opentelemetry, mcp, cloudflare, coding-agents | 1 | 0 | 2027-03-26 |
 | [Mac mini](solutions/tools/mac-mini/) | `candidate` | Компактный Mac на Apple Silicon (M6 до 32 ГБ, M5 Pro до 64 ГБ общей памяти, 307 ГБ/с) для локального инференса небольших и средних LLM и кластеризации по Thunderbolt 5. | hardware, local-inference, unified-memory, apple-silicon, clustering, self-hosted | 1 | 0 | 2027-02-21 |
 | [Magnitude](solutions/tools/magnitude/) | `candidate` | Движок локального инференса открытых LLM с распределением весов между GPU, оперативной памятью и SSD. | local-inference, llm-runtime, self-hosted, gpu, moe, openai-compatible | 1 | 0 | 2027-03-07 |
 | [Microsoft Copilot Retrieval API](solutions/tools/copilot-retrieval-api/) | `candidate` | Получение релевантных фрагментов корпоративных данных Microsoft 365 с учётом прав пользователя. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
@@ -116,6 +118,7 @@
 | [Redis](solutions/tools/redis/) | `candidate` | In-memory хранилище структур данных для горячего контекста и состояния активных агентных сессий. | cache, in-memory, session-context, vector-search, idp, aipdlc | 1 | 0 | 2027-02-23 |
 | [Rex Terminal](solutions/tools/rex-terminal/) | `candidate` | Терминал и мультиплексор для управления локальными и удалёнными сессиями, отображения состояния программ и восстановления поддерживаемых агентов. | terminal, multiplexer, coding-agents, session-management, self-hosted | 1 | 0 | 2027-03-05 |
 | [Safe Chain](solutions/tools/safe-chain/) | `candidate` | Защитная проверка загрузки зависимостей пакетными менеджерами. | technology-radar, ai-stack | 1 | 0 | 2027-03-07 |
+| [Second Brain](solutions/tools/second-brain/) | `candidate` | Общая память для MCP-клиентов в собственной учётной записи Cloudflare, позволяющая сохранить решение в одном клиенте и найти его по смыслу в другом. | agent-memory, mcp, semantic-search, cloudflare, self-hosted | 1 | 0 | 2027-03-26 |
 | [Serena](solutions/tools/serena/) | `candidate` | MCP-сервер, дающий агенту IDE-подобный поиск и правку кода на уровне символов через language servers (LSP) или платный JetBrains-плагин. | mcp-server, lsp, code-navigation, refactoring, claude-code, context-retrieval, python | 1 | 0 | 2027-02-21 |
 | [Skillland](solutions/tools/skillland/) | `candidate` | Каталог навыков агентов с оценками по открытым правилам и инструментами проверки SKILL.md. | agent-skills, discovery, validation, security, developer-tools | 1 | 0 | 2027-03-02 |
 | [Slack](solutions/tools/slack/) | `candidate` | ChatOps-поверхность для долгих агентных задач, уведомлений и запросов подтверждения. | chat-ops, agent-interface, collaboration, ag-ui, aipdlc | 1 | 0 | 2027-02-23 |
